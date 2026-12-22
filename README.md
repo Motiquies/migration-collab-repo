@@ -1,3 +1,6 @@
+> **已归档 / Archived:** 本仓库是迁移协作总仓，已归档；固定提交为 `354bf6af8d186d7b154c8423cbafa3e9a28a7349`，历史记录与 Release 保留。公开文本子集和完整快照查找方法见[迁移协作仓库整合说明](https://github.com/Motiquies/Motiquies-OpenSource/blob/main/docs/MIGRATION-REPO-INTEGRATION.md)与[仓库总览与归档说明](https://github.com/Motiquies/Motiquies-OpenSource/blob/main/docs/LEGACY-REPOSITORIES.md)。  
+> This migration collaboration repository is archived; its pinned commit is `354bf6af8d186d7b154c8423cbafa3e9a28a7349` and historical commits and releases remain available. See the [integration guide](https://github.com/Motiquies/Motiquies-OpenSource/blob/main/docs/MIGRATION-REPO-INTEGRATION.md) for the public text subset and full snapshot.
+
 # Minecraft 1.21.11 -> NeoForge 1.21.1 migration collaboration repository
 
 这是迁移协作源码仓库，同时提供脱敏后的公开快照；它不是可直接启动的发布包。
